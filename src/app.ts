@@ -196,4 +196,10 @@ app.get("/health", (_req, res) => {
   res.json({ status: "ok" });
 });
 
+export function resetState(): void {
+  trades.length = 0;
+  positions.clear();
+  realizedPnl.clear();
+}
+
 export default app;
